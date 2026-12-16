@@ -1,0 +1,17 @@
+[timestart] 0
+[size] 1200 700
+[pos] -1 -1
+*-25.000000 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[sst_width] 220
+[signals_width] 160
+[sst_expanded] 1
+@28
+tb_D_ff.CLK
+tb_D_ff.AR
+tb_D_ff.D
+tb_D_ff.Q
+tb_D_ff.nQ
+@24
+tb_D_ff.Q_bus[1:0]
+[pattern_trace] 1
+[pattern_trace] 0

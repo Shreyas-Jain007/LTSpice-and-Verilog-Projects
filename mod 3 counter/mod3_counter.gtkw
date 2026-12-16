@@ -1,0 +1,15 @@
+[timestart] 0
+[size] 1200 700
+[pos] -1 -1
+*-25.000000 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[sst_width] 220
+[signals_width] 160
+[sst_expanded] 1
+@28
+tb_mod3_counter.CLK
+tb_mod3_counter.AR
+tb_mod3_counter.UP_DN
+@24
+tb_mod3_counter.Y[3:0]
+[pattern_trace] 1
+[pattern_trace] 0
