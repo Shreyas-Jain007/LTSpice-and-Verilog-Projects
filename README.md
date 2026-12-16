@@ -1,2 +1,6 @@
-# LTSpice-adn-Verilog-Projects
-Collection of projects of various dififerent Electronics projects
+# LTSpice-and-Verilog-Projects
+Collection of projects of various different Electronics projects. </br>
+Implementations in LTSpice - 4 bit adder_subtractor </br>
+                           - 3 bit number x 2 bit number multiplier </br>
+Implementations in Verilog - D Flip Flop design using only basic gates and structural verilog. </br>
+                           - Mod 3 Up/Down counter using Moore FSM architecture with a enable and Up/Down input lines with freeze count when enable = 0
